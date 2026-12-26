@@ -1,0 +1,21 @@
+# Build output normally lives outside the tree (see Makefile BUILD_DIR),
+# but ignore the usual in-tree locations too.
+/build/
+/bin/
+*.o
+*.a
+*.test
+*.out
+
+# Bench output and Python caches
+/bench/results/
+__pycache__/
+*.pyc
+
+# Editor and OS noise
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini

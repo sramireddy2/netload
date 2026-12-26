@@ -1,0 +1,3 @@
+# The project is built in Linux (WSL); keep LF endings even when
+# files are checked out or edited from Windows.
+* text=auto eol=lf
